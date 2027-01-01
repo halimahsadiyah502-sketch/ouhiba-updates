@@ -1,0 +1,170 @@
+beIN SPORTS 1,1
+beIN SPORTS 2,2
+beIN SPORTS 3,3
+beIN SPORTS 4,4
+beIN SPORTS 5,5
+beIN SPORTS 6,6
+beIN SPORTS 7,7
+beIN SPORTS 8,8
+beIN SPORTS 9,9
+beIN SPORTS NEWS,10
+beIN SPORTS,11
+beIN 4K,14
+beIN SPORTS EN 1,21
+beIN SPORTS EN 2,22
+beIN SPORTS FR 1,26
+beIN SPORTS FR 2,27
+beIN SPORTS XTRA 1,41
+beIN SPORTS XTRA 2,42
+beIN SPORTS XTRA 3,43
+beIN SPORTS XTRA 4,44
+beIN SPORTS XTRA 5,45
+beIN SPORTS XTRA 6,46
+beIN SPORTS XTRA 7,47
+beIN SPORTS XTRA 8,48
+beIN SPORTS XTRA 9,49
+beIN MOVIES 1,51
+beIN MOVIES 2,52
+beIN MOVIES 3,53
+beIN MOVIES 4,54
+Star Action,61
+Star Movies,70
+MBC 2,82
+MBC Max,83
+MBC Bollywood,84
+Rotana Cinema,88
+Rotana Classic,89
+Dubai One,101
+MBC 1,111
+MBC Drama,112
+MBC 4,114
+Rotana Drama,121
+beIN SERIES 1,151
+beIN SERIES 2,152
+Star World HD,165
+MBC Action,180
+Channel 201,201
+Aljazeera Documentary HD,202
+BBC Earth,205
+Nat Geo HD,210
+Nat Geo Wild HD,212
+Asharq Discovery,213
+Asharq Documentary,214
+beIN GOURMET,250
+Food Network,252
+HGTV,260
+Rotana Clip,290
+Rotana Music,291
+Aghani Aghani TV,295
+MBC MOOD,297
+Channel 301,301
+Aljazeera Now,302
+Aljazeera Live,303
+Al Araby News HD,310
+France 24 - Arabic,311
+TRT Arabi HD,312
+Al Arabiya,313
+BBC Arabic,314
+Sky News Arabia,315
+CNBC Arabiya,316
+Asharq News,318
+Roya News,319
+Alekhbariah Syria,320
+Al Ekhabariya TV,321
+News KTV,322
+Algeria El Ikhbariya,323
+Al Mamlaka TV,324
+Aljazeera English HD,331
+CNN HD,335
+France 24 - English,336
+Euronews,337
+Bloomberg,339
+TRT World,340
+BBC World News HD,341
+Alarabiya Business,342
+QBC 4K,343
+QBC HD,344
+France 24 - French,351
+Channel 400,400
+Qatar TV,401
+Qatar TV 2 HD,402
+Qatar TV Quran,403
+Al Rayyan HD,404
+Al Rayyan Al Qadeem,405
+Al Araby 2 HD,406
+ROTANA Khalijiah,410
+ROTANA Comedy,411
+Kuwait TV 1,412
+Kuwait TV 2,413
+Saudi 1,414
+Al Quran Al Kareem,415
+Dubai TV,416
+Sama Dubai,417
+Sharjah TV,419
+Oman TV Cultural,420
+Oman TV,421
+Bahrain TV,422
+MTV Lebanon,425
+Al Jadeed TV,426
+LBC HD,427
+LBC International,428
+MEDI 1 TV,429
+Al Aoula TV,430
+Tunisia Watania 1,432
+Tunisia Watania 2,433
+Libya Alwatnya,434
+MBC Iraq HD,435
+Al Thaqafeya,436
+Thikrayat TV,437
+Laayoune TV,438
+Al Maghriba,439
+Athaqafia TV,440
+SBC Channel,441
+Jordan TV,442
+Roya TV,443
+Syria 1,444
+Al Souriya,445
+Channel 501,501
+Al Kass two HD,502
+Al Kass three HD,503
+Al Kass four HD,504
+Al Kass five HD,505
+Al Kass six HD,506
+Al Kass seven HD,507
+Al Kass eight HD,508
+Al Kass nine HD,509
+Al Kass ten HD,510
+Oman TV Sports HD,520
+Bahrain Sports 1 HD,521
+Dubai Sports,522
+Dubai Sports 2,523
+Dubai Racing,524
+Dubai Racing 2,525
+KSA Sports 1 HD,541
+KSA Sports 2 HD,542
+Thmanyah.1,546
+Thmanyah.2,547
+Thmanyah.3,548
+Thmanyah.4,549
+Kuwait Sport,552
+Arryadia HD,553
+Channel 601,601
+Baraem,602
+Disney Channel,608
+Disney Junior,609
+Cartoonito,610
+Baby TV HD,612
+MBC 3,613
+Cartoon Network Arabic,614
+Roya Kids,615
+Spacetoon,616
+beJunior,620
+Cartoon Network HD,622
+Channel 701,701
+beIN SPORTS MAX 2,702
+beIN SPORTS MAX 3,703
+beIN SPORTS MAX 4,704
+beIN SPORTS MAX 5,705
+beIN SPORTS MAX 6,706
+beIN BOX OFFICE 1,731
+beIN BOX OFFICE 2,732
